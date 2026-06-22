@@ -3,3 +3,10 @@
 .vscode/c_cpp_properties.json
 .vscode/launch.json
 .vscode/ipch
+
+# Debug & Trace Files
+compile_commands.json
+dump_trace.gdb
+*.bin
+*.psf
+*.py
