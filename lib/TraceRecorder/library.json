@@ -1,0 +1,11 @@
+{
+  "name": "TraceRecorder",
+  "version": "4.12.0",
+  "build": {
+    "srcFilter": [
+      "+<*.[c|cpp]>",
+      "-<extras>",
+      "-<streamports>"
+    ]
+  }
+}
